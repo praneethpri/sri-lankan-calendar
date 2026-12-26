@@ -1,0 +1,6 @@
+elm-stuff/
+dist/elm.js
+src-tauri/target/
+src-tauri/gen/
+*.AppImage
+node_modules/

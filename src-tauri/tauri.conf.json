@@ -1,0 +1,7 @@
+{
+ "productName":"Sri Lankan Calendar","version":"1.0.0","identifier":"lk.calendar.desktop",
+ "build":{"frontendDist":"../dist"},
+ "app":{"withGlobalTauri":true,"windows":[{"title":"Sri Lankan Calendar","width":860,"height":760,"minWidth":610,"minHeight":600,"decorations":false}],
+ "security":{"capabilities":[{"identifier":"desktop","windows":["main"],"permissions":["core:window:allow-close","core:window:allow-start-dragging"]}]}},
+ "bundle":{"active":true,"targets":["appimage"],"icon":["icons/icon.png"]}
+}
