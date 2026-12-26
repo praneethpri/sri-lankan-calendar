@@ -9,3 +9,4 @@ Hover over a red-bordered date or focus it with Tab for holiday details. Dates f
 ## Build
 
 Install Elm 0.19.2, Node.js, Rust and the Tauri 2 Linux prerequisites including WebKitGTK 4.1. Run `./build.sh`. With Playwright and Chromium installed, run `NODE_PATH=$(npm root -g) node test.cjs` for the UI checks and screenshot.
+![Calendar window](calendar.png)
